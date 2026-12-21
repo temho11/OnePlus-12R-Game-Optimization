@@ -20,6 +20,8 @@ Open research into Android Game Mode and ADB-based per-game performance profiles
 - [Device and test environment](device/device-info.md)
 - [Android Game Mode research](research/android-game-mode.md)
 - [ADB usage and safety](scripts/README.md)
+- [Frame statistics capture](scripts/collect_frame_stats.bat)
+- [Frame-time measurement notes](research/frame-time-measurement.md)
 
 ## Important distinction
 
