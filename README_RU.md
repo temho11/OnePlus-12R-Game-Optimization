@@ -46,3 +46,34 @@
 - [Инструкция по ADB-профилям](scripts/README_RU.md)
 
 Англоязычные оригиналы сохранены рядом с русскими переводами.
+
+## Поисковые запросы и ключевые слова
+
+Проект посвящён исследованию производительности Android-игр на OnePlus 12R, настройке Android Game Mode и применению игровых профилей через ADB.
+
+Русские поисковые фразы:
+
+- оптимизация игр на Android и OnePlus 12R;
+- как повысить стабильность FPS на OnePlus 12R;
+- настройка игрового режима Android через ADB;
+- Android Game Mode и Custom Mode;
+- настройка FPS и downscale для Android-игр;
+- оптимизация Snapdragon 8 Gen 2 без root;
+- измерение времени кадра и frame pacing на Android;
+- игровой профиль для Zenless Zone Zero;
+- настройки производительности Wuthering Waves на Android;
+- диагностика производительности игр через ADB.
+
+English search terms:
+
+- OnePlus 12R gaming optimization;
+- Android gaming performance tuning;
+- Android Game Mode ADB commands;
+- per-game FPS override and downscaling;
+- Snapdragon 8 Gen 2 gaming performance;
+- Android frame time and frame pacing;
+- Zenless Zone Zero OnePlus 12R settings;
+- non-root Android game optimization;
+- ADB game performance diagnostics.
+
+> Важно: ключевые слова описывают содержание опубликованных исследований. Применение FPS override или downscale не гарантирует фактический FPS, улучшение frame pacing или снижение температуры. Результаты необходимо проверять отдельно для каждой игры, версии прошивки и устройства.
