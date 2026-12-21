@@ -34,3 +34,15 @@
 ## Участие
 
 При публикации результатов указывайте модель устройства, точную сборку Android/OxygenOS, версию игры, вывод команд, внутриигровые настройки, длительность теста и измерения FPS/frame time. Непроверенные результаты обязательно помечайте.
+
+
+## Полная документация на русском языке
+
+- [Устройство и среда тестирования](device/device-info_RU.md)
+- [Профиль Zenless Zone Zero](profiles/zenless-zone-zero_RU.md)
+- [Общий игровой профиль](profiles/multi-game-profile_RU.md)
+- [Исследование Android Game Mode](research/android-game-mode_RU.md)
+- [Измерение времени кадров](research/frame-time-measurement_RU.md)
+- [Инструкция по ADB-профилям](scripts/README_RU.md)
+
+Англоязычные оригиналы сохранены рядом с русскими переводами.
