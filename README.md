@@ -1,5 +1,7 @@
 # OnePlus 12R Gaming Optimization
 
+**Language / Язык:** [English](README.md) · [Русский — полная инструкция](README_RU.md)
+
 Open research into Android Game Mode and ADB-based per-game performance profiles, initially tested on the OnePlus 12R (CPH2585).
 
 **Project status: experimental.** Results are device-, firmware-, game- and workload-dependent. This repository does not promise higher real-world FPS or lower temperatures.
