@@ -20,6 +20,8 @@
 - [Устройство и условия испытаний](device/device-info.md)
 - [Исследование Android Game Mode](research/android-game-mode.md)
 - [Использование ADB и безопасность](scripts/README.md)
+- [Сбор статистики кадров](scripts/collect_frame_stats.bat)
+- [Методика измерения времени кадров](research/frame-time-measurement.md)
 
 ## Важное уточнение
 
